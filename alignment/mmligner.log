@@ -1,0 +1,29 @@
+[0;37;1;44mMMLigner (v1.0):  Minimum Message Length (MML) alignment of protein structures[0;0m
+[0;1;37;1;46mAuthors:    Collier, Allison, Lesk, Stuckey, Garcia de la Banda, Konagurthu.  [0m
+       
+Parsing Brookhaven PDB      .../AlphaFold2.pdb:A   nResi = 100   [ [32;4mOK[0m ]
+Parsing Brookhaven PDB      ...s/OmegaFold.pdb:A   nResi = 100   [ [32;4mOK[0m ]
+Computing MMLigner alignment...
+...building MFP Library                                          [ [32;4mOK[0m ]
+...filtering MFP library                                                  73.166  %         100.000 %[ [32;4mOK[0m ]
+...clustering filtered MFP library                               [ [32;4mOK[0m ]
+...generating seed alignments                                             70.175  %         100.000 %[ [32;4mOK[0m ]1 seeds
+...expectation maximization on seed alignments using I-value...
+   ...perturbing seed alignment 1 of 1            0.000   %         2.000   %         4.000   %         6.000   %         8.000   %         10.000  %         12.000  %         14.000  %         16.000  %         100.000 %      [ [32;4mOK[0m ]
+   [only 1 resultant alignment is significant]
+Writing aligment output to  [33;4mAlphaFold2_vs_OmegaFold__1.afasta[0m [ [32;4mOK[0m ]
+Writing alignment stats to  [33;4mAlphaFold2_vs_OmegaFold__1.stats[0m  [ [32;4mOK[0m ]
+Writing superposed pdb to   [33;4mOmegaFold_superposed__1.pdb[0m       [ [32;4mOK[0m ]
+Summary:
+Alignment 1 stats
+Structure Sizes =   100, 100
+Coverage        =   46       
+RMSD            =     1.478 A
+I(A)            =    53.947 bits
+NULL(S & T)     =  7055.520 bits
+I(A & <S,T>)    =  6912.614 bits
+Compression     =   142.906 bits (+ve better; -ve worse)
+-------
+                                  --=o0o=--
+                                     [35;4mDONE[0m 
+                                  --=o0o=--
